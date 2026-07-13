@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CotiClass - Nouveau Paiement</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex h-screen">
+
+<!-- Sidebar -->
+
+<aside class="w-64 bg-white border-r flex flex-col justify-between">
+
+<div>
+
+<div class="flex items-center gap-3 p-6">
+
+<div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center">
+
+<i class="fa-solid fa-graduation-cap text-white"></i>
+
+</div>
+
+<h1 class="font-bold text-2xl">
+CotiClass
+</h1>
+
+</div>
+
+<nav class="mt-6">
+
+<a href="dashboardGerant.html"
+class="flex items-center gap-3 px-6 py-3 hover:bg-gray-100">
+
+<i class="fa-solid fa-table-columns"></i>
+
+Tableau de bord
+
+</a>
+
+<a href="gerantPaiement.html"
+class="flex items-center gap-3 px-6 py-3 bg-blue-50 text-blue-600 border-r-4 border-blue-600 font-semibold">
+
+<i class="fa-solid fa-wallet"></i>
+
+Paiements
+
+</a>
+
+<a href="gerantCampagne.html"
+class="flex items-center gap-3 px-6 py-3 hover:bg-gray-100">
+
+<i class="fa-solid fa-bullhorn"></i>
+
+Campagnes
+
+</a>
+
+<a href="gerantApprenants.html"
+class="flex items-center gap-3 px-6 py-3 hover:bg-gray-100">
+
+<i class="fa-solid fa-users"></i>
+
+Apprenants
+
+</a>
+
+</nav>
+
+</div>
+
+<div class="border-t p-5 flex justify-between items-center">
+
+<div class="flex gap-3 items-center">
+
+<img
+src="https://i.pravatar.cc/45?img=15"
+class="rounded-full w-10 h-10">
+
+<div>
+
+<p class="font-semibold">
+Mamadou
+</p>
+
+<p class="text-gray-500 text-sm">
+Gérant
+</p>
+
+</div>
+
+</div>
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+</div>
+
+</aside>
+
+<!-- Main -->
+
+<div class="flex-1">
+
+<!-- Header -->
+
+<header class="bg-white border-b px-10 py-6 flex justify-between items-center">
+
+<div>
+
+<h1 class="text-3xl font-bold">
+
+Nouveau Paiement
+
+</h1>
+
+<p class="text-gray-500">
+
+Enregistrement d'une cotisation
+
+</p>
+
+</div>
+
+<div class="flex gap-5 items-center">
+
+<i class="fa-regular fa-bell text-xl"></i>
+
+<select class="border rounded-lg px-4 py-2">
+
+<option>
+
+Année 2025-2026
+
+</option>
+
+</select>
+
+</div>
+
+</header>
+
+<!-- Formulaire -->
+
+<div class="p-10">
+
+<div class="bg-white rounded-2xl shadow p-8 max-w-3xl">
+
+<form>
+
+<!-- Recherche -->
+
+<div>
+
+<label class="font-semibold">
+
+Rechercher un apprenant
+
+</label>
+
+<input
+type="text"
+placeholder="nom à rechercher..."
+class="mt-2 w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+
+</div>
+
+<!-- Type -->
+
+<div class="mt-6">
+
+<label class="font-semibold">
+
+Type de paiement
+
+</label>
+
+<div class="flex gap-6 mt-3 flex-wrap">
+
+<label class="flex items-center gap-2">
+<input type="radio" checked class="accent-blue-600">
+Cotisation hebdomadaire
+</label>
+
+<label class="flex items-center gap-2">
+<input type="radio" class="accent-blue-600">
+Anniversaire
+</label>
+
+<label class="flex items-center gap-2">
+<input type="radio" class="accent-blue-600">
+Cas social
+</label>
+
+<label class="flex items-center gap-2">
+<input type="radio" class="accent-blue-600">
+Décès
+</label>
+
+</div>
+
+</div>
+
+<!-- Montant -->
+
+<div class="mt-6">
+
+<label class="font-semibold">
+
+Montant
+
+</label>
+
+<input
+type="text"
+value="2000 FCFA"
+class="mt-2 w-full border rounded-lg px-4 py-3">
+
+</div>
+
+<!-- Semaines -->
+
+<div class="mt-6">
+
+<label class="font-semibold">
+
+Sélectionner les semaines
+
+</label>
+
+<div class="flex flex-wrap gap-3 mt-4">

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CotiClass - Campagnes</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-white border-r flex flex-col">
+
+        <!-- Logo -->
+        <div class="h-20 flex items-center px-8 border-b">
+            <div class="w-10 h-10 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <span class="ml-3 text-2xl font-bold">
+                CotiClass
+            </span>
+        </div>
+
+        <!-- Menu -->
+        <nav class="flex-1 mt-8">
+
+            <a href="#" class="flex items-center px-8 py-3 text-gray-600 hover:bg-gray-100">
+                <i class="fa-solid fa-table-columns w-6"></i>
+                <span>Tableau de bord</span>
+            </a>
+
+            <a href="#" class="flex items-center px-8 py-3 text-gray-600 hover:bg-gray-100">
+                <i class="fa-regular fa-credit-card w-6"></i>
+                <span>Paiements</span>
+            </a>
+
+            <a href="#"
+                class="flex items-center px-8 py-3 bg-indigo-50 text-indigo-700 border-r-4 border-indigo-600 font-semibold">
+
+                <i class="fa-solid fa-bullhorn w-6"></i>
+                <span>Campagnes</span>
+
+            </a>
+
+            <a href="#" class="flex items-center px-8 py-3 text-gray-600 hover:bg-gray-100">
+                <i class="fa-solid fa-users w-6"></i>
+                <span>Apprenants</span>
+            </a>
+
+        </nav>
+
+        <!-- Profil -->
+        <div class="border-t p-6 flex justify-between items-center">
+
+            <div class="flex items-center">
+
+                <img
+                    src="https://i.pravatar.cc/45"
+                    class="rounded-full">
+
+                <div class="ml-3">
+                    <h3 class="font-semibold">Mamadou</h3>
+                    <p class="text-gray-500 text-sm">Gérant</p>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-arrow-right-from-bracket text-gray-500"></i>
+
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="flex-1 bg-gray-50">
+
+        <!-- Header -->
+        <header class="bg-white border-b px-10 py-6 flex justify-between">
+
+            <div>
+
+                <h1 class="text-3xl font-bold">
+                    Campagnes
+                </h1>
+
+                <p class="text-gray-500">
+                    Gestion des collectes spéciales
+                </p>
+
+            </div>
+
+            <div class="flex items-center gap-5">
+
+                <button>
+                    <i class="fa-regular fa-bell text-xl"></i>
+                </button>
+
+                <button class="border rounded-lg px-4 py-2 bg-white">
+                    Année 2025-2026
+                    <i class="fa-solid fa-chevron-down ml-2"></i>
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Contenu -->
+        <section class="p-10">
+
+            <div class="flex justify-between items-center">
+
+                <h2 class="text-2xl font-semibold">
+                    Collectes en cours
+                </h2>
+
+                <button
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-semibold">
+
+                    Nouvelle campagne
+
+                </button>
+
+            </div>
+
+            <!-- Cards -->
+            <div class="grid grid-cols-2 gap-8 mt-8 max-w-4xl">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-sm p-6">
+
+                    <div class="flex justify-between">
+
+                        <div>
+
+                            <h3 class="font-bold text-lg">
+                                Anniversaire du Délégué
+                            </h3>
+
+                            <p class="text-gray-500">
+                                Anniversaire
+                            </p>
+
+                        </div>
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            En cours
+                        </span>
+
+                    </div>
+
+                    <div class="mt-5">
+
+                        <div class="flex justify-between text-sm mb-2">
+                            <span>Progression</span>
+                            <span>75%</span>
+                        </div>
+
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+
+                            <div class="bg-green-500 h-2 rounded-full w-3/4"></div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex justify-between mt-5">
+
+                        <h4 class="font-bold">
+                            15 000 FCFA
+                        </h4>
+
+                        <span class="text-gray-500">
+                            /20 000 FCFA
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between mt-4 text-gray-500 text-sm">
+
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            22 participants
+                        </span>
+
+                        <span>
+                            Échéance le 15 Oct
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-sm p-6">
+
+                    <div class="flex justify-between">
+
+                        <div>
+
+                            <h3 class="font-bold text-lg">
+                                Soutien Cas Social - M. Diop
+                            </h3>
+
+                            <p class="text-gray-500">
+                                Cas social
+                            </p>
+
+                        </div>
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            En cours
+                        </span>
+
+                    </div>
+
+                    <div class="mt-5">
+
+                        <div class="flex justify-between text-sm mb-2">
+                            <span>Progression</span>
+                            <span>45%</span>
+                        </div>
+
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+
+                            <div class="bg-green-500 h-2 rounded-full w-[45%]"></div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex justify-between mt-5">
+
+                        <h4 class="font-bold">
+                            45 000 FCFA
+                        </h4>
+
+                        <span class="text-gray-500">
+                            /100 000 FCFA
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between mt-4 text-gray-500 text-sm">
+
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            18 participants
+                        </span>
+
+                        <span>
+                            Échéance le 20 Oct
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-sm p-6">
+
+                    <div class="flex justify-between">
+
+                        <div>
+
+                            <h3 class="font-bold text-lg">
+                                Achat Rames de papier
+                            </h3>
+
+                            <p class="text-gray-500">
+                                Matériel
+                            </p>
+
+                        </div>
+
+                        <span
+                            class="bg-gray-200 text-gray-600 px-3 py-1 rounded-full text-sm">
+                            Clôturée
+                        </span>
+
+                    </div>
+
+                    <div class="mt-5">
+
+                        <div class="flex justify-between text-sm mb-2">
+                            <span>Progression</span>
+                            <span>100%</span>
+                        </div>
+
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+
+                            <div class="bg-gray-700 h-2 rounded-full w-full"></div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex justify-between mt-5">
+
+                        <h4 class="font-bold">
+                            35 000 FCFA
+                        </h4>
+
+                        <span class="text-gray-500">
+                            /35 000 FCFA
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between mt-4 text-gray-500 text-sm">
+
+                        <span>
+                            <i class="fa-solid fa-users"></i>
+                            32 participants
+                        </span>
+
+                        <span>
+                            Échéance le 30 Sep
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

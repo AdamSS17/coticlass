@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>CotiClass - Mes paiements</title>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-white border-r flex flex-col">
+
+        <div class="p-6 border-b">
+            <h1 class="text-2xl font-bold text-blue-700">
+                CotiClass
+            </h1>
+        </div>
+
+        <nav class="flex-1 px-4 py-6 space-y-2">
+
+            <a href="#"
+                class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-100">
+                🏠
+                <span>Mon tableau de bord</span>
+            </a>
+
+            <a href="#"
+                class="flex items-center gap-3 p-3 rounded-lg bg-blue-50 text-blue-700 font-semibold">
+                💳
+                <span>Mes paiements</span>
+            </a>
+
+            <a href="#"
+                class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-100">
+                🔔
+                <span>Notifications</span>
+            </a>
+
+        </nav>
+
+        <div class="border-t p-5 flex items-center gap-3">
+
+            <img
+                src="https://i.pravatar.cc/60"
+                class="w-10 h-10 rounded-full">
+
+            <div class="flex-1">
+
+                <h3 class="font-semibold">
+                    Amadou D.
+                </h3>
+
+                <p class="text-sm text-gray-500">
+                    Apprenant
+                </p>
+
+            </div>
+
+            ➜
+
+        </div>
+
+    </aside>
+
+
+    <!-- Contenu -->
+    <main class="flex-1 p-10">
+
+        <div class="flex justify-between items-center">
+
+            <div>
+
+                <h2 class="text-3xl font-bold">
+                    Mes paiements
+                </h2>
+
+                <p class="text-gray-500">
+                    Suivi complet de vos versements
+                </p>
+
+            </div>
+
+            <select class="border rounded-lg px-4 py-2">
+                <option>Année 2025-2026</option>
+            </select>
+
+        </div>
+
+
+        <!-- Filtres -->
+        <div class="grid grid-cols-2 gap-6 mt-8 max-w-xl">
+
+            <div>
+
+                <label class="text-sm text-gray-500">
+                    FILTRER PAR TYPE
+                </label>
+
+                <select class="w-full border rounded-lg p-3 mt-1">
+                    <option>Tous les types</option>
+                </select>
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-500">
+                    PÉRIODE
+                </label>
+
+                <select class="w-full border rounded-lg p-3 mt-1">
+                    <option>Derniers 30 jours</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- Tableau -->
+        <div class="bg-white rounded-xl shadow mt-8 overflow-hidden">
+
+            <table class="w-full">
+
+                <thead class="bg-gray-50 text-gray-500 text-sm uppercase">
+
+                <tr>
+
+                    <th class="text-left p-4">Date</th>
+                    <th class="text-left p-4">Type</th>
+                    <th class="text-left p-4">Montant</th>
+                    <th class="text-left p-4">Semaine(s)</th>
+                    <th class="text-left p-4">Statut</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody class="divide-y">
+
+                <tr>
+
+                    <td class="p-4">12 Oct 2023</td>
+                    <td class="p-4 text-blue-600">Hebdomadaire</td>
+                    <td class="p-4 font-semibold">2 000 FCFA</td>
+                    <td class="p-4">S8</td>
+
+                    <td class="p-4">
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            Validé
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td class="p-4">05 Oct 2023</td>
+                    <td class="p-4 text-blue-600">Hebdomadaire</td>
+                    <td class="p-4 font-semibold">2 000 FCFA</td>
+                    <td class="p-4">S7</td>
+
+                    <td class="p-4">
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            Validé
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td class="p-4">28 Sep 2023</td>
+                    <td class="p-4 text-blue-600">Anniversaire</td>
+                    <td class="p-4 font-semibold">5 000 FCFA</td>
+                    <td class="p-4">-</td>
+
+                    <td class="p-4">
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            Validé
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td class="p-4">21 Sep 2023</td>
+                    <td class="p-4 text-blue-600">Cas Social</td>
+                    <td class="p-4 font-semibold">1 000 FCFA</td>
+                    <td class="p-4">-</td>
+
+                    <td class="p-4">
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            Validé
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td class="p-4">14 Sep 2023</td>
+                    <td class="p-4 text-blue-600">Hebdomadaire</td>
+                    <td class="p-4 font-semibold">2 000 FCFA</td>
+                    <td class="p-4">S6</td>
+
+                    <td class="p-4">
+
+                        <span
+                            class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                            Validé
+                        </span>
+
+                    </td>
+
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- Résumé -->
+        <div
+            class="bg-white rounded-xl shadow mt-8 p-6 flex justify-between items-center">
+
+            <div>
+
+                <p class="text-gray-500">
+                    Bilan récapitulatif
+                </p>
+
+                <h3 class="font-semibold text-lg">
+                    Total versé cette année
+                </h3>
+
+            </div>
+
+            <div class="text-right">
+
+                <h2 class="text-4xl font-bold text-blue-700">
+                    12 000 FCFA
+                </h2>
+
+                <p class="text-gray-400">
+                    sur 16 000 attendus
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
